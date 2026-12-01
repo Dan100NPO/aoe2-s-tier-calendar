@@ -272,9 +272,9 @@ def build():
             desc.append(f"Official site: {info['web']}")
         desc += ["", dates_note, "", "Data: Liquipedia (CC BY-SA 3.0)."]
 
-        loc = location
+        loc = ", ".join(x for x in (info.get("venue"), info.get("city"), info.get("country")) if x)
         if not loc:
-            loc = ", ".join(x for x in (info.get("city"), info.get("country")) if x)
+            loc = location
         if info.get("type", "").lower() == "online" and not loc:
             loc = "Online"
 
