@@ -11,11 +11,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4a44bb6b2537bdde@aoe2-s-tier-calendar
-DTSTAMP:20261201T224856Z
+DTSTAMP:20261201T224941Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20261130
 SUMMARY:AoE2: The League: Division 1
-LOCATION:World Hamburg
+LOCATION:CinemaxX Hamburg Dammtor\, World
 URL:https://liquipedia.net/ageofempires/The_League
 DESCRIPTION:Prize pool: $58\,500\nFormat: 3v3\, Round Robin & Double Elimin
  ation\nType: Online/Offline\n\nWatch:\n• Twitch: https://www.twitch.tv/d
@@ -29,11 +29,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6f4cf55628289477@aoe2-s-tier-calendar
-DTSTAMP:20261201T224856Z
+DTSTAMP:20261201T224941Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261201
 SUMMARY:AoE2: The Garrison 2026
-LOCATION:Hamburg
+LOCATION:CinemaxX Hamburg Dammtor\, Hamburg\, Germany
 URL:https://liquipedia.net/ageofempires/The_Garrison/2026
 DESCRIPTION:Prize pool: $46\,000\nFormat: 1v1\, Double Elimination\nType: O
  ffline\n\nWatch:\n• Twitch: https://www.twitch.tv/beingesports\nSchedule
@@ -46,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:18363a519c4b19ab@aoe2-s-tier-calendar
-DTSTAMP:20261201T224856Z
+DTSTAMP:20261201T224941Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270329
 SUMMARY:AoE2: T90 Titans League 6: Platinum League
@@ -64,11 +64,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13590d5805907c93@aoe2-s-tier-calendar
-DTSTAMP:20261201T224856Z
+DTSTAMP:20261201T224941Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270419
 SUMMARY:AoE2: Royal Blood: Age of Empires II
-LOCATION:Sucha
+LOCATION:Czocha Castle\, Sucha\, Poland
 URL:https://liquipedia.net/ageofempires/Royal_Blood/AoE2
 DESCRIPTION:Prize pool: $50\,000\nFormat: 1v1\nType: Offline\n\nWatch: stre
  am links not announced yet — check Liquipedia.\nSchedule\, brackets & VO
@@ -81,7 +81,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaacf5240a85762c@aoe2-s-tier-calendar
-DTSTAMP:20261201T224856Z
+DTSTAMP:20261201T224941Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270607
 SUMMARY:AoE2: MembTV Event - TBA
