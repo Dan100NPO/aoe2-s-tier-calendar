@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:4a44bb6b2537bdde@aoe2-s-tier-calendar
-DTSTAMP:20261207T011349Z
+DTSTAMP:20261208T062717Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20261130
 SUMMARY:AoE2: The League: Division 1
@@ -29,7 +29,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6f4cf55628289477@aoe2-s-tier-calendar
-DTSTAMP:20261207T011349Z
+DTSTAMP:20261208T062717Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261201
 SUMMARY:AoE2: The Garrison 2026
@@ -46,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:18363a519c4b19ab@aoe2-s-tier-calendar
-DTSTAMP:20261207T011349Z
+DTSTAMP:20261208T062717Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270329
 SUMMARY:AoE2: T90 Titans League 6: Platinum League
@@ -64,7 +64,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:13590d5805907c93@aoe2-s-tier-calendar
-DTSTAMP:20261207T011349Z
+DTSTAMP:20261208T062717Z
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270419
 SUMMARY:AoE2: Royal Blood: Age of Empires II
@@ -73,15 +73,15 @@ URL:https://liquipedia.net/ageofempires/Royal_Blood/AoE2
 DESCRIPTION:Prize pool: $50\,000\nFormat: 1v1\nType: Offline\n\nWatch: stre
  am links not announced yet — check Liquipedia.\nSchedule\, brackets & VO
  Ds: https://liquipedia.net/ageofempires/Royal_Blood/AoE2\nOfficial site: h
- ttps://www.fusionesportsleague.com/\n\nMatch times not published yet: date
- s are as listed on Liquipedia (event-local). They'll switch to Melbourne t
- ime automatically once the schedule is out.\n\nData: Liquipedia (CC BY-SA 
- 3.0).
+ ttps://www.fusionesportsleague.com/events/details/royal-blood\n\nMatch tim
+ es not published yet: dates are as listed on Liquipedia (event-local). The
+ y'll switch to Melbourne time automatically once the schedule is out.\n\nD
+ ata: Liquipedia (CC BY-SA 3.0).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:aaacf5240a85762c@aoe2-s-tier-calendar
-DTSTAMP:20261207T011349Z
+DTSTAMP:20261208T062717Z
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270607
 SUMMARY:AoE2: MembTV Event - TBA
